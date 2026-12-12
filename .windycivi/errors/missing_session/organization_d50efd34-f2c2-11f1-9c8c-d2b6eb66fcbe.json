@@ -1,0 +1,14 @@
+{
+  "name": "Rhode Island General Assembly",
+  "classification": "legislature",
+  "parent_id": null,
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ri/government",
+    "name": "Rhode Island",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ri"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Senate",
+  "classification": "upper",
+  "parent_id": "d50efd34-f2c2-11f1-9c8c-d2b6eb66fcbe",
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ri/government",
+    "name": "Rhode Island",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ri"
+  }
+}
